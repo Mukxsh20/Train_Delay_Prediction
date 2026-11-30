@@ -1,0 +1,167 @@
+{
+    "accuracy": 0.7983,
+    "f1_score": 0.8063,
+    "precision": 0.8329,
+    "recall": 0.7983,
+    "confusion_matrix": [
+        [
+            70262,
+            13967
+        ],
+        [
+            46289,
+            168163
+        ]
+    ],
+    "feature_importances": [
+        {
+            "feature": "season (categorical)",
+            "importance": 0.2067
+        },
+        {
+            "feature": "route_historical_ontime_pct",
+            "importance": 0.1452
+        },
+        {
+            "feature": "late_incoming_rake",
+            "importance": 0.1366
+        },
+        {
+            "feature": "season_severity_score",
+            "importance": 0.1325
+        },
+        {
+            "feature": "is_monsoon_season",
+            "importance": 0.1305
+        },
+        {
+            "feature": "zone_congestion_index",
+            "importance": 0.0669
+        },
+        {
+            "feature": "train_type (categorical)",
+            "importance": 0.0489
+        },
+        {
+            "feature": "track_doubled",
+            "importance": 0.0329
+        },
+        {
+            "feature": "zone_abbr (categorical)",
+            "importance": 0.0328
+        },
+        {
+            "feature": "zone_fog_index",
+            "importance": 0.0229
+        },
+        {
+            "feature": "month",
+            "importance": 0.019
+        },
+        {
+            "feature": "is_fog_risk",
+            "importance": 0.0072
+        },
+        {
+            "feature": "fog_risk_score",
+            "importance": 0.0051
+        },
+        {
+            "feature": "distance_km",
+            "importance": 0.0038
+        },
+        {
+            "feature": "loco_age_years",
+            "importance": 0.0032
+        },
+        {
+            "feature": "is_electrified",
+            "importance": 0.0018
+        },
+        {
+            "feature": "scheduled_travel_hours",
+            "importance": 0.0013
+        },
+        {
+            "feature": "is_festival_season",
+            "importance": 0.0007
+        },
+        {
+            "feature": "has_lhb_coaches",
+            "importance": 0.0006
+        },
+        {
+            "feature": "is_hdn_route",
+            "importance": 0.0004
+        },
+        {
+            "feature": "traction_type (categorical)",
+            "importance": 0.0003
+        },
+        {
+            "feature": "is_rake_shared",
+            "importance": 0.0003
+        },
+        {
+            "feature": "coach_age_years",
+            "importance": 0.0001
+        },
+        {
+            "feature": "source_station_category (categorical)",
+            "importance": 0.0
+        },
+        {
+            "feature": "destination_station_category (categorical)",
+            "importance": 0.0
+        },
+        {
+            "feature": "day_of_week",
+            "importance": 0.0
+        },
+        {
+            "feature": "departure_hour",
+            "importance": 0.0
+        },
+        {
+            "feature": "is_weekend",
+            "importance": 0.0
+        },
+        {
+            "feature": "is_night_departure",
+            "importance": 0.0
+        },
+        {
+            "feature": "is_peak_hour",
+            "importance": 0.0
+        },
+        {
+            "feature": "num_scheduled_stops",
+            "importance": 0.0
+        },
+        {
+            "feature": "psr_count",
+            "importance": 0.0
+        },
+        {
+            "feature": "is_circular_route",
+            "importance": 0.0
+        },
+        {
+            "feature": "maintenance_score",
+            "importance": 0.0
+        },
+        {
+            "feature": "seat_utilisation_pct",
+            "importance": 0.0
+        },
+        {
+            "feature": "is_overloaded",
+            "importance": 0.0
+        },
+        {
+            "feature": "is_special_train",
+            "importance": 0.0
+        }
+    ],
+    "eval_source": "Train Holdout Validation Split (20% of ir_train.csv)"
+}

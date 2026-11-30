@@ -1,0 +1,13 @@
+# Large Kaggle CSV datasets (ir_train.csv ~337 MB exceeds GitHub's 100 MB limit)
+/ir_train.csv
+/ir_test.csv
+/data/
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.venv/
+venv/
+*.log
